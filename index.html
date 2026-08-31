@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DeenTech Workspace</title>
+    <title>Medium – Human stories & ideas</title>
     <style>
         :root {
             --bg-cream: #F7F4ED;
@@ -54,19 +54,21 @@
             border-bottom: 1px solid #333333;
         }
 
-        .logo {
-            font-family: var(--font-serif);
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: -1.5px;
-            color: var(--text-dark);
-            text-decoration: none;
+        .logo-container {
+            display: flex;
+            align-items: center;
             cursor: pointer;
-            white-space: nowrap;
+            text-decoration: none;
         }
 
-        header.dark-header .logo {
-            color: #FFFFFF;
+        .logo-svg {
+            height: 28px;
+            fill: var(--text-dark);
+            transition: fill 0.3s ease;
+        }
+
+        header.dark-header .logo-svg {
+            fill: #FFFFFF;
         }
 
         .nav-right {
@@ -418,8 +420,8 @@
             header {
                 padding: 12px 16px;
             }
-            .logo {
-                font-size: 22px;
+            .logo-svg {
+                height: 22px;
             }
             .nav-right {
                 gap: 10px;
@@ -451,7 +453,11 @@
 <body>
 
     <header id="main-header">
-        <a class="logo" onclick="navigateTo('view-home')">DeenTech</a>
+        <div class="logo-container" onclick="navigateTo('view-home')">
+            <svg class="logo-svg" viewBox="0 0 195 38" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18.8 0c1.3 0 2.4.8 2.8 2l.3.8 11.2 29.5 11.1-29.4c.4-1.2 1.5-2 2.8-2h12.5v4.2h-3.4c-1.3 0-2.3.9-2.3 2.2v25.2c0 1.3 1 2.3 2.3 2.3h3.4V38H41.3v-4.2h3.6c1.3 0 2.3-1 2.3-2.3V11l-12.7 32.7h-3.2L18 11v20.5c0 1.3 1 2.3 2.3 2.3h3.6V38H0v-4.2h3.6c1.3 0 2.3-1 2.3-2.3V8.4c0-1.3-1-2.2-2.3-2.2H0V0h18.8zm53.4 11.2c8.8 0 15.5 6 15.5 14.1 0 8.2-6.8 13.9-15.7 13.9-8.8 0-15.5-6-15.5-14.1 0-8.1 6.8-13.9 15.7-13.9zm0 4.2c-5.8 0-10 4.6-10 9.8 0 5.2 4.1 9.7 10 9.7 5.8 0 10-4.5 10-9.7.1-5.2-4.1-9.8-10-9.8zm36.7-4.2c8.8 0 15.1 6.1 15.1 14.1 0 8.1-6.4 13.9-15.4 13.9-3.7 0-7.3-1.1-9.9-3.3V38h-5.2V11.8h5.2v2.7c2.6-2.2 6.2-3.3 10.2-3.3zm-1 4.2c-5.7 0-9.7 4.5-9.7 9.8 0 5.2 4 9.7 9.7 9.7 5.6 0 9.6-4.5 9.6-9.7 0-5.3-4-9.8-9.6-9.8zm41.2-12.2V38h-5.2v-2.8c-2.6 2.2-6.2 3.3-9.9 3.3-8.9 0-15.4-5.8-15.4-13.9 0-8 6.3-14.1 15.1-14.1 4 0 7.6 1.1 10.2 3.3V3.2h5.2zm-10.4 12.2c-5.6 0-9.6 4.5-9.6 9.8 0 5.2 4 9.7 9.6 9.7 5.7 0 9.7-4.5 9.7-9.7 0-5.3-4-9.8-9.7-9.8zm23.1-4.2h5.2V38h-5.2V11.2zm2.6-11.2c1.8 0 3.2 1.4 3.2 3.2 0 1.8-1.4 3.2-3.2 3.2-1.8 0-3.2-1.4-3.2-3.2 0-1.8 1.4-3.2 3.2-3.2zm20.3 11.2c6.1 0 10.8 3.8 10.8 10v16.8h-5.2V22c0-4.3-3.1-6.7-7-6.7-4.4 0-8.3 3.3-8.3 8.3V38h-5.2V11.2h5.2v2.8c2.4-2.1 6.1-2.8 9.7-2.8z"/>
+            </svg>
+        </div>
         <nav class="nav-right">
             <button class="nav-link" onclick="navigateTo('view-about')">Our story</button>
             <button class="nav-link" onclick="navigateTo('view-membership')">Membership</button>
@@ -500,7 +506,7 @@
             <h2 class="section-heading">Why membership?</h2>
             <div class="feature-block">
                 <h3>Reward writers</h3>
-                <p>Your membership directly supports the writers, editors, curators, and teams who make DeenTech a vibrant home for human stories.</p>
+                <p>Your membership directly supports the writers, editors, curators, and teams who make Medium a vibrant home for human stories.</p>
             </div>
             <div class="feature-block">
                 <h3>Unlock every story</h3>
@@ -515,7 +521,7 @@
             
             <div class="pricing-grid">
                 <div class="price-card">
-                    <h3 style="font-size: 20px;">DeenTech Member</h3>
+                    <h3 style="font-size: 20px;">Medium Member</h3>
                     <p style="font-size: 14px; margin-top: 8px;"><strong>$35 for 1 year</strong> <s style="color:#888">$50</s></p>
                     <button class="btn-select" onclick="openModal('Select Member')">Select</button>
                     <ul style="list-style: none; font-size: 13px; line-height: 2;">
@@ -525,11 +531,11 @@
                     </ul>
                 </div>
                 <div class="price-card">
-                    <h3 style="font-size: 20px;">Friend of DeenTech</h3>
+                    <h3 style="font-size: 20px;">Friend of Medium</h3>
                     <p style="font-size: 14px; margin-top: 8px;"><strong>$105 for 1 year</strong> <s style="color:#888">$150</s></p>
                     <button class="btn-select" onclick="openModal('Select Friend')">Select</button>
                     <ul style="list-style: none; font-size: 13px; line-height: 2;">
-                        <li>✓ All DeenTech member benefits</li>
+                        <li>✓ All Medium member benefits</li>
                         <li>✓ Give 4x more to writers</li>
                         <li>✓ Share member-only stories with anyone</li>
                     </ul>
@@ -546,7 +552,7 @@
     <div id="view-about" class="page-view">
         <div class="about-container">
             <h1 class="about-title">Everyone has a story to tell</h1>
-            <p class="about-text">DeenTech is a home for human stories and ideas. Here, anyone can share knowledge and wisdom with the world—without having to build a mailing list or a following first.</p>
+            <p class="about-text">Medium is a home for human stories and ideas. Here, anyone can share knowledge and wisdom with the world—without having to build a mailing list or a following first.</p>
             <p class="about-text"><span class="about-highlight">Ultimately, our goal is to deepen our collective understanding of the world through the power of writing.</span></p>
             
             <div style="margin-top: 60px;">
@@ -573,7 +579,7 @@
     <div id="auth-modal" class="modal">
         <div class="modal-content">
             <button class="close-modal" onclick="closeModal()">✕</button>
-            <h2 id="modal-title" style="font-family: var(--font-serif); margin-bottom: 20px;">Join DeenTech</h2>
+            <h2 id="modal-title" style="font-family: var(--font-serif); margin-bottom: 20px;">Join Medium</h2>
             <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 24px;">Create an account to read, write, and deepen your understanding.</p>
             <button class="btn-outline" style="width:100%; margin-bottom: 12px;" onclick="closeModal()">Sign in with Google</button>
             <button class="btn-outline" style="width:100%; margin-bottom: 12px;" onclick="closeModal()">Sign in with Email</button>
